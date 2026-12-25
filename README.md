@@ -11,6 +11,9 @@ and Plug.
   as MCP tools at `POST /mcp` and as plain JSON under `/v1`. It is a controller plugin,
   enabled in `_system`. Its contract is the core's page `docs/public/plugins/http_api.md`.
 
+[Flezha](https://github.com/flezha/flezha) runs many lightweight, composable workers, called relays,
+in one distributed, durable runtime.
+
 This README covers the repository.
 
 ## Layout
