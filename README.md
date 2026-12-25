@@ -12,7 +12,7 @@ and Plug.
   enabled in `_system`. Its contract is the core's page `docs/public/plugins/http_api.md`.
 
 [Flezha](https://github.com/flezha/flezha) runs many lightweight, composable workers called relays
-in one distributed and durable runtime.
+in a distributed and durable runtime.
 
 This README covers the repository.
 
